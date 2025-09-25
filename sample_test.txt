@@ -1,0 +1,2 @@
+{"text":"From: support@bank-example.com\nSubject: Urgent: Verify your account\n\nDear user,\nPlease verify your account now: http://bank-example.verify-online.xyz/login\nThank you"}
+
